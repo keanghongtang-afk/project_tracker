@@ -54,4 +54,6 @@ Tracker automatically detects the completion rate of each project based on the f
 
 You can also manually adjust the completion rate if you believe the automatically calculated value is inaccurate.
 
+The program will detect your .md files as most developer use it as their plan, so by detecting it, it will get good accuracy on the completion rate.
+
 > **Note:** The project is still under development, so the completion rate detection may not always be accurate. Feedback and improvements are welcome.
